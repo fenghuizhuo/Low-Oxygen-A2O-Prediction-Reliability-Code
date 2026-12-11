@@ -1,0 +1,68 @@
+# Experimental data
+data/
+raw_data/
+private_data/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.npy
+*.npz
+*.mat
+*.h5
+*.hdf5
+
+# Generated results and model artifacts
+outputs/
+results/
+models/
+artifacts/
+cache/
+manifests/
+figures/
+*.joblib
+*.pkl
+*.pickle
+*.log
+*_manifest.json
+.12_staging_*/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Python environments
+.venv/
+venv/
+env/
+environment_full.txt
+environment_versions.txt
+
+# IDE and local configuration
+.idea/
+.vscode/
+.env
+.env.*
+*.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Manuscripts and private documents
+*.docx
+*.doc
+*.pdf
+
+# Local archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
